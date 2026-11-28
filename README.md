@@ -8,7 +8,8 @@ Projeto da disciplina de Gestão de Projetos – Universidade de Vila Velha, 202
 - Conteúdo pedagógico (atividades e nivelamento): [`docs/conteudo-pedagogico.md`](docs/conteudo-pedagogico.md)
 - Termo de uso e segurança: [`docs/privacidade.md`](docs/privacidade.md)
 - Casos de teste manuais: [`docs/testes/casos-de-teste.md`](docs/testes/casos-de-teste.md)
-- EAP do Projeto e Análise de Pontos de Função
+- EAP do Projeto: [`docs/documentacao.pdf`](docs/documentacao.pdf)
+- Análise de Pontos de Função: [`docs/APF_AJAI.xlsx`](docs/APF_AJAI.xlsx)
 
 **Stack:** Expo SDK 58 (React Native + TypeScript), API Fastify, banco SQLite em arquivo, voz Azure AI Speech (com `expo-speech` de reserva).
 
