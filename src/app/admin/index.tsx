@@ -73,12 +73,12 @@ export default function InicioAdmin() {
       ))}
       <Botao titulo="Atualizar lista" variante="secundario" onPress={() => setVersao((v) => v + 1)} />
 
-      <Cartao>
+      {/* <Cartao>
         <Corpo>
           Senha esquecida (de qualquer perfil): POST /admin/usuarios/:id/senha-provisoria, ou no servidor: npm run
           usuario:senha -- usuário, e-mail ou telefone.
         </Corpo>
-      </Cartao>
+      </Cartao> */}
       <Botao titulo="Trocar senha" variante="secundario" onPress={() => router.push("/admin/senha")} />
       <Botao
         titulo="Sair"
